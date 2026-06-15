@@ -7,3 +7,4 @@ android/gradle/
 android/gradlew
 android/gradlew.bat
 *.log
+project-manifest.json
